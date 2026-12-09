@@ -5,7 +5,7 @@
     @media (prefers-reduced-motion: reduce) { .beacon { animation: none; } }
   </style>
   <title id="title">Aurora Software Labs</title>
-  <desc id="desc">An illustrated robot studio mascot against violet and mint brush strokes beside the Aurora Software Labs wordmark.</desc>
+  <desc id="desc">An illustrated robot studio mascot against a violet and mint mountain landscape beside the Aurora Software Labs wordmark.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1"><stop stop-color="#111328"/><stop offset="1" stop-color="#201833"/></linearGradient>
     <linearGradient id="violet"><stop stop-color="#bda5ff"/><stop offset="1" stop-color="#806af3"/></linearGradient>
@@ -13,6 +13,18 @@
     <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#c6b9ff" opacity=".22"/></pattern>
   </defs>
   <rect x="1" y="1" width="1118" height="328" rx="26" fill="url(#background)" stroke="#575071" stroke-width="2"/>
+  <defs>
+    <clipPath id="landscape"><rect x="2" y="2" width="1116" height="326" rx="25"/></clipPath>
+    <radialGradient id="sky"><stop stop-color="#7551a5"/><stop offset="1" stop-color="#19172c"/></radialGradient>
+  </defs>
+  <g clip-path="url(#landscape)">
+    <rect x="2" y="2" width="1116" height="326" fill="url(#sky)"/>
+    <circle cx="384" cy="82" r="41" fill="#d2b7ff" opacity=".55"/>
+    <path d="M0 186 101 110 148 149 217 88 332 177 392 129 462 185 572 123 644 191 770 137 863 209 963 158 1120 235V330H0Z" fill="#4b3769"/>
+    <path d="M0 237 109 174 150 202 232 144 294 217 378 174 470 241 540 205 636 245 703 198 765 233 845 188 940 243 1032 204 1120 249V330H0Z" fill="#2e254b"/>
+    <path d="M0 252 74 232 125 249 210 226 296 273 405 242 483 276 583 249 680 274 830 244 935 278 1032 249 1120 284V330H0Z" fill="#151628"/>
+    <path d="M0 302Q209 248 419 303T805 297t315-8" stroke="#75edc8" stroke-opacity=".22" stroke-width="3" fill="none"/>
+  </g>
   <path d="M46 45h405v240H46z" fill="url(#dots)"/>
   <path d="m45 128 70-15-33-1 51-9 240-8 30 5-15 9 45-4-21 14 29 4-26 33-86 15-260 1 17-9-41 1 16-12-25-2z" fill="url(#violet)" transform="rotate(-7 240 140)"/>
   <path d="m75 200 37-12-16-3 46-10 236 5 31 6-12 10 33 1-26 15 9 11-64 15-270-5 22-10-35 1 16-13-19-3z" fill="url(#mint)" transform="rotate(5 245 208)"/>
@@ -41,6 +53,6 @@
     <text x="514" y="94" fill="#86f2d1" font-size="19" font-weight="700" letter-spacing="4">INDEPENDENT SOFTWARE STUDIO</text>
     <text x="510" y="161" fill="#f9f6ff" font-size="64" font-weight="800">Aurora</text>
     <text x="510" y="224" fill="#f9f6ff" font-size="64" font-weight="800">Software Labs</text>
-    <text x="514" y="267" fill="#d7cdec" font-size="24">Tools for work, study &amp; community.</text>
+    <text x="514" y="267" fill="#d7cdec" font-size="24">Apps for work, study &amp; community.</text>
   </g>
 </svg>
