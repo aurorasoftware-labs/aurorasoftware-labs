@@ -1,18 +1,27 @@
 [![Aurora Software Labs — Independent software studio](assets/aurora-profile-banner.svg)](https://aurorasoftwarelabs.pages.dev/)
 
-## Hey! 👋
+## Hi, we’re Aurora Software Labs 👋
 
-We’re **Aurora Software Labs**, an independent studio building privacy-first apps for work, study, and communities. Explore our offline tools, request a custom build, or see what’s in development.
+We build software for everyday tasks, from tracking rent and studying for the Maharashtra SSC to checking crop health. Our offline tools keep your data on your device. We also build custom apps for teams and communities.
 
-[Website](https://aurorasoftwarelabs.pages.dev/) · [Products](https://aurorasoftwarelabs.pages.dev/products) · [Contact](https://aurorasoftwarelabs.pages.dev/contact) · [Request a custom build](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform)
+[Studio website](https://aurorasoftwarelabs.pages.dev/) · [Product catalog](https://aurorasoftwarelabs.pages.dev/products) · [Request a custom build](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform) · [Get support](https://aurorasoftwarelabs.pages.dev/contact)
 
-### What we’re building
+### Try an Aurora app
 
-- **Veya** — a communication prototype for schools and organizations.
-- **Aurora Parish Hub** — a community and parish-office platform.
-- **OMNIS** — a Build with Codex project for investigating software issues and verifying repairs.
+| If you want to… | Start here |
+| --- | --- |
+| Keep track of rent, tenant balances, and utility readings | 🏠 [RentLog PRO for Android](https://rentlogpro.pages.dev/) |
+| Check a crop leaf photo with on-device AI | 🌱 [CropGuard web scanner](https://cropguard.pages.dev/web/) · [Windows releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases) |
+| Plan your SSC revision and check off textbook chapters | 📚 [SSC Compass](https://ssc-compass-2027-asl.web.app) |
 
----
+### On the workbench
+
+- **[Veya](https://aurorasoftwarelabs.pages.dev/products/veya)** is an early communication prototype for schools and organizations, with workspaces, announcements, and channels.
+- **[Aurora Parish Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub)** is in development for parish offices and communities, with plans for events and community communication.
+- **OMNIS** is our Build with Codex project for investigating software issues and testing proposed repairs.
+
+<details>
+<summary><strong>Explore the full project directory</strong></summary>
 
 ## Products
 
@@ -46,6 +55,8 @@ We’re **Aurora Software Labs**, an independent studio building privacy-first a
 | **CropGuard Downloads** | Public Windows installer and release notes. | [Releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases) · [GitHub](https://github.com/aurorasoftware-labs/cropguard-downloads) |
 | **GitHub Profile** | Source for this profile page. | [GitHub](https://github.com/aurorasoftware-labs/aurorasoftware-labs) |
 
-Private repository links require GitHub access. Product pages, public releases, and public repositories are available to visitors.
+Private repositories require GitHub access.
 
-[Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [Licensing & activation](https://aurorasoftwarelabs.pages.dev/licensing)
+</details>
+
+[Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [Licensing and activation](https://aurorasoftwarelabs.pages.dev/licensing)
