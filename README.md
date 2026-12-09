@@ -11,7 +11,9 @@
 
 ## Hi, we’re Aurora Software Labs 👋
 
-We build software for landlords, growers, students, and communities. RentLog PRO keeps records on your phone, CropGuard analyzes leaf photos on your device, and our custom builds help teams manage events, directories, and shared work.
+**Aurora Software Labs is an independent studio building apps for everyday work, learning, and community life.** Our projects span property management and crop health with **RentLog PRO** and **CropGuard**, exam prep with **SSC Compass** and **Aurora Science Quiz**, and résumé building with **Aurora Career Studio**.
+
+We also build custom tools for groups. **Aurora Identity Hub** helps teams create ID cards and directories, while **Aurora Crew Hub** brings events, trips, and shared expenses into one place. On the workbench, we’re exploring organization messaging with **Veya**, parish management with **Aurora Parish Hub**, and software repair workflows with **OMNIS**.
 
 ## Featured projects
 
