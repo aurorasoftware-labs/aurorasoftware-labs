@@ -1,12 +1,16 @@
-<div align="center">
+[![Aurora Software Labs — Independent software studio](assets/aurora-profile-banner.svg)](https://aurorasoftwarelabs.pages.dev/)
 
-# Aurora Software Labs
+## Hey! 👋
 
-**Independent software studio building privacy-first apps for work, study, and communities.**
+We’re **Aurora Software Labs**, an independent studio building privacy-first apps for work, study, and communities. Explore our offline tools, request a custom build, or see what’s in development.
 
 [Website](https://aurorasoftwarelabs.pages.dev/) · [Products](https://aurorasoftwarelabs.pages.dev/products) · [Contact](https://aurorasoftwarelabs.pages.dev/contact) · [Request a custom build](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform)
 
-</div>
+### What we’re building
+
+- **Veya** — a communication prototype for schools and organizations.
+- **Aurora Parish Hub** — a community and parish-office platform.
+- **OMNIS** — a Build with Codex project for investigating software issues and verifying repairs.
 
 ---
 
