@@ -1,24 +1,55 @@
+<div align="center">
+
 [![Aurora Software Labs — Independent software studio](assets/aurora-profile-banner.svg)](https://aurorasoftwarelabs.pages.dev/)
+
+<a href="https://aurorasoftwarelabs.pages.dev/"><img alt="Website" src="https://img.shields.io/badge/Website-6848a8?style=for-the-badge"></a>
+<a href="https://aurorasoftwarelabs.pages.dev/products"><img alt="Products" src="https://img.shields.io/badge/Products-4c3b73?style=for-the-badge"></a>
+<a href="https://github.com/aurorasoftware-labs?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-272445?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://aurorasoftwarelabs.pages.dev/contact"><img alt="Support" src="https://img.shields.io/badge/Support-23665c?style=for-the-badge"></a>
+
+</div>
 
 ## Hi, we’re Aurora Software Labs 👋
 
-We build software for everyday tasks, from tracking rent and studying for the Maharashtra SSC to checking crop health. Our offline tools keep your data on your device. We also build custom apps for teams and communities.
+We build software for landlords, growers, students, and communities. RentLog PRO keeps records on your phone, CropGuard analyzes leaf photos on your device, and our custom builds help teams manage events, directories, and shared work.
 
-[Studio website](https://aurorasoftwarelabs.pages.dev/) · [Product catalog](https://aurorasoftwarelabs.pages.dev/products) · [Request a custom build](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform) · [Get support](https://aurorasoftwarelabs.pages.dev/contact)
+## Featured projects
 
-### Try an Aurora app
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://rentlogpro.pages.dev/"><img width="520" src="assets/profile-rentlog.svg" alt="RentLog PRO"></a><br>Manage properties, tenant balances, and utility readings on Android.</td>
+    <td width="50%" valign="top"><a href="https://cropguard.pages.dev/web/"><img width="520" src="assets/profile-cropguard.svg" alt="CropGuard"></a><br>Open the browser scanner to analyze a crop leaf photo.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ssc-compass-2027-asl.web.app"><img width="520" src="assets/profile-ssc-compass.svg" alt="SSC Compass"></a><br>Plan revision and check off textbook chapters as you go.</td>
+    <td width="50%" valign="top"><a href="https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub"><img width="520" src="assets/profile-crew-hub.svg" alt="Aurora Crew Hub"></a><br>A custom space for events, badges, trips, and shared expenses.</td>
+  </tr>
+</table>
 
-| If you want to… | Start here |
+[CropGuard Android and Windows downloads](https://cropguard.pages.dev/download.html) · [SSC Compass source](https://github.com/aurorasoftware-labs/sscsountdown) · [All products](https://aurorasoftwarelabs.pages.dev/products)
+
+## Technology stack
+
+| What we build | Tools we use |
 | --- | --- |
-| Keep track of rent, tenant balances, and utility readings | 🏠 [RentLog PRO for Android](https://rentlogpro.pages.dev/) |
-| Check a crop leaf photo with on-device AI | 🌱 [CropGuard web scanner](https://cropguard.pages.dev/web/) · [Windows releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases) |
-| Plan your SSC revision and check off textbook chapters | 📚 [SSC Compass](https://ssc-compass-2027-asl.web.app) |
+| Web apps and PWAs | **JavaScript** · **HTML** · **CSS** |
+| Hosting and optional account sync | **Cloudflare Pages** · **Firebase** · **Supabase** |
+| On-device crop analysis | **TensorFlow Lite** · **WebAssembly** |
+| Automation and installer distribution | **Node.js** · **GitHub Releases** |
 
-### On the workbench
+## On the workbench
 
-- **[Veya](https://aurorasoftwarelabs.pages.dev/products/veya)** is an early communication prototype for schools and organizations, with workspaces, announcements, and channels.
-- **[Aurora Parish Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub)** is in development for parish offices and communities, with plans for events and community communication.
+- **[Veya](https://aurorasoftwarelabs.pages.dev/products/veya)** is an early communication prototype for schools and organizations.
+- **[Aurora Parish Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub)** is in development for parish-office workflows, events, and community communication.
 - **OMNIS** is our Build with Codex project for investigating software issues and testing proposed repairs.
+
+## GitHub snapshot
+
+[![5 public repositories, 4 featured projects, and 17 repos in this directory](assets/profile-snapshot.svg)](https://github.com/aurorasoftware-labs?tab=repositories)
+
+Snapshot from 9 December 2026. [Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [See contribution activity](https://github.com/aurorasoftware-labs)
+
+## Project directory
 
 <details>
 <summary><strong>Explore the full project directory</strong></summary>
@@ -59,4 +90,8 @@ Private repositories require GitHub access.
 
 </details>
 
-[Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [Licensing and activation](https://aurorasoftwarelabs.pages.dev/licensing)
+## Let’s build something
+
+Have an idea for a tool or a custom build? [Tell us about your project](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform).
+
+[Contact Aurora](https://aurorasoftwarelabs.pages.dev/contact) · [Licensing and activation](https://aurorasoftwarelabs.pages.dev/licensing)
