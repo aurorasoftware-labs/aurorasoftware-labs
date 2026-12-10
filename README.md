@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Aurora Software Labs — Independent Software Studio](assets/aurora-studio-night.png)](https://aurorasoftwarelabs.pages.dev/)
+[![Aurora Software Labs — Independent Software Studio](assets/aurora-profile-banner.svg)](https://aurorasoftwarelabs.pages.dev/)
 
 [**Studio website**](https://aurorasoftwarelabs.pages.dev/) · [**Products**](https://aurorasoftwarelabs.pages.dev/products) · [**Request a custom build**](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform) · [**Support**](https://aurorasoftwarelabs.pages.dev/contact)
 
