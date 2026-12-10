@@ -16,29 +16,58 @@ We also build custom tools for groups. **Aurora Identity Hub** helps teams creat
 
 ### Apps and custom builds
 
-- **RentLog PRO** — Offline Android ledger for managing properties, tenants, rent payments, balances, and utility readings. [Product site](https://rentlogpro.pages.dev/) · [Private repo](https://github.com/aurorasoftware-labs/rentlog)
-- **CropGuard** — On-device leaf photo analysis for crop health. Available on Android, Windows, and the web. [Product site](https://cropguard.pages.dev/) · [Web scanner](https://cropguard.pages.dev/web/) · [Windows releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases) · [Private repo](https://github.com/aurorasoftware-labs/cropguard)
-- **Aurora Identity Hub** — Custom ID card generator and crew directory with optional cloud sync. Built by request. [Product details](https://aurorasoftwarelabs.pages.dev/products/aurora-identity-hub) · [Private repo](https://github.com/aurorasoftware-labs/thecrewid)
-- **Aurora Crew Hub** — Custom online community space for teams and clubs, with events, profiles, badges, trips, and shared expenses. [Product details](https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub) · [Private repo](https://github.com/aurorasoftware-labs/crew-hub-template)
-- **SSC Compass** — Mobile-friendly Maharashtra SSC study planner with an editable textbook checklist and progress tracking. [Open app](https://ssc-compass-2027-asl.web.app) · [GitHub](https://github.com/aurorasoftware-labs/sscsountdown)
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/profile-rentlog.svg" alt="RentLog PRO" width="520"><br><strong>RentLog PRO</strong><p>Offline Android ledger for managing properties, tenants, rent payments, balances, and utility readings.</p><p><a href="https://rentlogpro.pages.dev/">Product site</a> · <a href="https://github.com/aurorasoftware-labs/rentlog">Private repo</a></p></td>
+    <td width="50%" valign="top"><img src="assets/profile-cropguard.svg" alt="CropGuard" width="520"><br><strong>CropGuard</strong><p>On-device leaf photo analysis for crop health. Available on Android, Windows, and the web.</p><p><a href="https://cropguard.pages.dev/">Product site</a> · <a href="https://cropguard.pages.dev/web/">Web scanner</a> · <a href="https://github.com/aurorasoftware-labs/cropguard-downloads/releases">Windows releases</a> · <a href="https://github.com/aurorasoftware-labs/cropguard">Private repo</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>Aurora Identity Hub</strong><p>Custom ID card generator and crew directory with optional cloud sync. Built by request.</p><p><a href="https://aurorasoftwarelabs.pages.dev/products/aurora-identity-hub">Product details</a> · <a href="https://github.com/aurorasoftware-labs/thecrewid">Private repo</a></p></td>
+    <td width="50%" valign="top"><img src="assets/profile-crew-hub.svg" alt="Aurora Crew Hub" width="520"><br><strong>Aurora Crew Hub</strong><p>Custom online community space for teams and clubs, with events, profiles, badges, trips, and shared expenses.</p><p><a href="https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub">Product details</a> · <a href="https://github.com/aurorasoftware-labs/crew-hub-template">Private repo</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/profile-ssc-compass.svg" alt="SSC Compass" width="520"><br><strong>SSC Compass</strong><p>Mobile-friendly Maharashtra SSC study planner with an editable textbook checklist and progress tracking.</p><p><a href="https://ssc-compass-2027-asl.web.app">Open app</a> · <a href="https://github.com/aurorasoftware-labs/sscsountdown">GitHub</a></p></td>
+    <td></td>
+  </tr>
+</table>
 
 ### In development
 
-- **Veya** — Early communication prototype for organization workspaces, announcements, and channels. [Product details](https://aurorasoftwarelabs.pages.dev/products/veya) · [Private repo](https://github.com/aurorasoftware-labs/Veya)
-- **Aurora Parish Hub** — Parish management project covering community communication, events, and parish-office workflows. [Product details](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub) · [Private repo](https://github.com/aurorasoftware-labs/parish-hub-template)
-- **OMNIS** — Build with Codex project for investigating software issues and verifying proposed repairs. [Private repo](https://github.com/aurorasoftware-labs/omnis_build_with_codex)
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Veya</strong><p>Early communication prototype for organization workspaces, announcements, and channels.</p><p><a href="https://aurorasoftwarelabs.pages.dev/products/veya">Product details</a> · <a href="https://github.com/aurorasoftware-labs/Veya">Private repo</a></p></td>
+    <td width="50%" valign="top"><strong>Aurora Parish Hub</strong><p>Parish management project covering community communication, events, and parish-office workflows.</p><p><a href="https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub">Product details</a> · <a href="https://github.com/aurorasoftware-labs/parish-hub-template">Private repo</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>OMNIS</strong><p>Build with Codex project for investigating software issues and verifying proposed repairs.</p><p><a href="https://github.com/aurorasoftware-labs/omnis_build_with_codex">Private repo</a></p></td>
+    <td></td>
+  </tr>
+</table>
 
 ### More apps, tools, and repositories
 
-- **Aurora Career Studio** — Résumé builder with templates, live feedback, and optional account sync. [Private repo](https://github.com/aurorasoftware-labs/aurora-career-studio)
-- **Aurora Science Quiz** — Offline practice for science and Indian current affairs, including verbal rounds. [Private repo](https://github.com/aurorasoftware-labs/science-quiz)
-- **MeterSplit** — Local-first electricity bill splitter for homes that share a main meter and use a sub-meter. [Private repo](https://github.com/aurorasoftware-labs/metersplit)
-- **Aurora WhatsApp Support Bot** — Answers common product questions and directs customers to support. [GitHub](https://github.com/aurorasoftware-labs/asl-whatsapp-bot)
-- **ShopLedger Legacy Workshop** — Workshop codebase for a billing, inventory, and customer ledger application. [GitHub](https://github.com/aurorasoftware-labs/shopledger-legacy-workshop)
-- **Repo Linker** — Private project repository. [Private repo](https://github.com/aurorasoftware-labs/repo-linker)
-- **Aurora Software Labs website** — Source for the studio website and product catalog. [Visit website](https://aurorasoftwarelabs.pages.dev/) · [Private repo](https://github.com/aurorasoftware-labs/aurorasoftwarelabs)
-- **CropGuard Downloads** — Public Windows installer and release notes. [Releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases) · [GitHub](https://github.com/aurorasoftware-labs/cropguard-downloads)
-- **GitHub Profile** — Source for this profile page. [GitHub](https://github.com/aurorasoftware-labs/aurorasoftware-labs)
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Aurora Career Studio</strong><p>Résumé builder with templates, live feedback, and optional account sync.</p><p><a href="https://github.com/aurorasoftware-labs/aurora-career-studio">Private repo</a></p></td>
+    <td width="50%" valign="top"><strong>Aurora Science Quiz</strong><p>Offline practice for science and Indian current affairs, including verbal rounds.</p><p><a href="https://github.com/aurorasoftware-labs/science-quiz">Private repo</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>MeterSplit</strong><p>Local-first electricity bill splitter for homes that share a main meter and use a sub-meter.</p><p><a href="https://github.com/aurorasoftware-labs/metersplit">Private repo</a></p></td>
+    <td width="50%" valign="top"><strong>Aurora WhatsApp Support Bot</strong><p>Answers common product questions and directs customers to support.</p><p><a href="https://github.com/aurorasoftware-labs/asl-whatsapp-bot">GitHub</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>ShopLedger Legacy Workshop</strong><p>Workshop codebase for a billing, inventory, and customer ledger application.</p><p><a href="https://github.com/aurorasoftware-labs/shopledger-legacy-workshop">GitHub</a></p></td>
+    <td width="50%" valign="top"><strong>Repo Linker</strong><p>Private project repository.</p><p><a href="https://github.com/aurorasoftware-labs/repo-linker">Private repo</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>Aurora Software Labs website</strong><p>Source for the studio website and product catalog.</p><p><a href="https://aurorasoftwarelabs.pages.dev/">Visit website</a> · <a href="https://github.com/aurorasoftware-labs/aurorasoftwarelabs">Private repo</a></p></td>
+    <td width="50%" valign="top"><strong>CropGuard Downloads</strong><p>Public Windows installer and release notes.</p><p><a href="https://github.com/aurorasoftware-labs/cropguard-downloads/releases">Releases</a> · <a href="https://github.com/aurorasoftware-labs/cropguard-downloads">GitHub</a></p></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>GitHub Profile</strong><p>Source for this profile page.</p><p><a href="https://github.com/aurorasoftware-labs/aurorasoftware-labs">GitHub</a></p></td>
+    <td></td>
+  </tr>
+</table>
 
 Private repository links require GitHub access.
 
