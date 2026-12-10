@@ -1,60 +1,55 @@
 <div align="center">
 
-[![Aurora Software Labs — Independent software studio](assets/aurora-profile-banner.svg)](https://aurorasoftwarelabs.pages.dev/)
+[![Aurora Software Labs — Independent Software Studio. An aurora over a mountain lake at night.](assets/aurora-studio-night.png)](https://aurorasoftwarelabs.pages.dev/)
 
-<a href="https://aurorasoftwarelabs.pages.dev/"><img alt="Website" src="https://img.shields.io/badge/Website-6848a8?style=for-the-badge"></a>
-<a href="https://aurorasoftwarelabs.pages.dev/products"><img alt="Products" src="https://img.shields.io/badge/Products-4c3b73?style=for-the-badge"></a>
-<a href="https://github.com/aurorasoftware-labs?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-272445?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://aurorasoftwarelabs.pages.dev/contact"><img alt="Support" src="https://img.shields.io/badge/Support-23665c?style=for-the-badge"></a>
+[**Visit the studio**](https://aurorasoftwarelabs.pages.dev/) &nbsp;·&nbsp; [**Explore the apps**](https://aurorasoftwarelabs.pages.dev/products) &nbsp;·&nbsp; [**Start a project**](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform)
 
 </div>
 
-## Hi, we’re Aurora Software Labs 👋
+## A studio for everyday work, learning, and community
 
-**Aurora Software Labs is an independent studio building apps for everyday work, learning, and community life.** Our projects span property management and crop health with **RentLog PRO** and **CropGuard**, exam prep with **SSC Compass** and **Aurora Science Quiz**, and résumé building with **Aurora Career Studio**.
+Aurora Software Labs is an independent studio building apps for growers, landlords, students, and the groups they belong to. Our work ranges from crop analysis and offline ledgers to exam prep, résumé builders, and custom community software. Many of our tools keep data on the device so people can keep working without a connection.
 
-We also build custom tools for groups. **Aurora Identity Hub** helps teams create ID cards and directories, while **Aurora Crew Hub** brings events, trips, and shared expenses into one place. On the workbench, we’re exploring organization messaging with **Veya**, parish management with **Aurora Parish Hub**, and software repair workflows with **OMNIS**.
+## Explore our work
 
-## Featured projects
+![Three scenes at dusk: a grower examining a leaf, a student's desk, and a group gathered around a table.](assets/aurora-portfolio-scenes.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://rentlogpro.pages.dev/"><img width="520" src="assets/profile-rentlog.svg" alt="RentLog PRO"></a><br>Manage properties, tenant balances, and utility readings on Android.</td>
-    <td width="50%" valign="top"><a href="https://cropguard.pages.dev/web/"><img width="520" src="assets/profile-cropguard.svg" alt="CropGuard"></a><br>Open the browser scanner to analyze a crop leaf photo.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://ssc-compass-2027-asl.web.app"><img width="520" src="assets/profile-ssc-compass.svg" alt="SSC Compass"></a><br>Plan revision and check off textbook chapters as you go.</td>
-    <td width="50%" valign="top"><a href="https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub"><img width="520" src="assets/profile-crew-hub.svg" alt="Aurora Crew Hub"></a><br>A custom space for events, badges, trips, and shared expenses.</td>
-  </tr>
-</table>
+### 🌿 Field and home
 
-[CropGuard Android and Windows downloads](https://cropguard.pages.dev/download.html) · [SSC Compass source](https://github.com/aurorasoftware-labs/sscsountdown) · [All products](https://aurorasoftwarelabs.pages.dev/products)
+Check a crop leaf photo with **CropGuard**, track rent and utilities with **RentLog PRO**, or split a shared electricity bill with **MeterSplit**.
 
-## Technology stack
+[Try the CropGuard web scanner](https://cropguard.pages.dev/web/) · [Get CropGuard for Android or Windows](https://cropguard.pages.dev/download.html) · [Explore RentLog PRO](https://rentlogpro.pages.dev/)
 
-| What we build | Tools we use |
-| --- | --- |
-| Web apps and PWAs | **JavaScript** · **HTML** · **CSS** |
-| Hosting and optional account sync | **Cloudflare Pages** · **Firebase** · **Supabase** |
-| On-device crop analysis | **TensorFlow Lite** · **WebAssembly** |
-| Automation and installer distribution | **Node.js** · **GitHub Releases** |
+### ✦ Learning and careers
+
+Plan your Maharashtra SSC revision with **SSC Compass**, practice science and current affairs with **Aurora Science Quiz**, or draft a résumé with **Aurora Career Studio**.
+
+[Open SSC Compass](https://ssc-compass-2027-asl.web.app) · [View its source](https://github.com/aurorasoftware-labs/sscsountdown)
+
+### ◇ Teams and communities
+
+**Aurora Identity Hub** creates custom ID cards and member directories. **Aurora Crew Hub** brings events, trips, badges, and shared expenses into one space for teams and clubs.
+
+[Explore Identity Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-identity-hub) · [Explore Crew Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub)
+
+---
 
 ## On the workbench
 
-- **[Veya](https://aurorasoftwarelabs.pages.dev/products/veya)** is an early communication prototype for schools and organizations.
-- **[Aurora Parish Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub)** is in development for parish-office workflows, events, and community communication.
-- **OMNIS** is our Build with Codex project for investigating software issues and testing proposed repairs.
+- **Veya** explores announcements, channels, and workspaces for schools and organizations. [See Veya](https://aurorasoftwarelabs.pages.dev/products/veya)
+- **Aurora Parish Hub** is in development for parish-office workflows, events, and community communication. [See Parish Hub](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub)
+- **OMNIS** explores how to investigate software issues and verify proposed repairs. [Private repository](https://github.com/aurorasoftware-labs/omnis_build_with_codex)
 
-## GitHub snapshot
+## How we build
 
-[![5 public repositories, 4 featured projects, and 17 repos in this directory](assets/profile-snapshot.svg)](https://github.com/aurorasoftware-labs?tab=repositories)
+We use **JavaScript**, **HTML**, and **CSS** for our web apps, **TensorFlow Lite** and **WebAssembly** for in-browser crop analysis, and **Firebase** or **Supabase** where a project needs accounts or sync. We use **Cloudflare Pages**, **Node.js**, and **GitHub Releases** across hosting, automation, and distribution.
 
-Snapshot from 9 December 2026. [Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [See contribution activity](https://github.com/aurorasoftware-labs)
+## Aurora on GitHub
 
-## Project directory
+[Browse public repositories](https://github.com/aurorasoftware-labs?tab=repositories) · [See contribution activity](https://github.com/aurorasoftware-labs#js-contribution-activity) · [Get CropGuard releases](https://github.com/aurorasoftware-labs/cropguard-downloads/releases)
 
 <details>
-<summary><strong>Explore the full project directory</strong></summary>
+<summary><strong>Browse the full project directory</strong></summary>
 
 ## Products
 
@@ -92,8 +87,6 @@ Private repositories require GitHub access.
 
 </details>
 
-## Let’s build something
-
-Have an idea for a tool or a custom build? [Tell us about your project](https://docs.google.com/forms/d/e/1FAIpQLSeHtgTcdpgXIkw3wPNsEkCizknqQ8X_fjS8Zhe-w6b0_u731Q/viewform).
+---
 
 [Contact Aurora](https://aurorasoftwarelabs.pages.dev/contact) · [Licensing and activation](https://aurorasoftwarelabs.pages.dev/licensing)
