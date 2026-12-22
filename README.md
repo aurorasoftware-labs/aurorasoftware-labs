@@ -30,18 +30,17 @@ Aurora Software Labs is an independent studio building tools for accessibility, 
 | **Aurora Identity Hub** | A tailored identity-card and member-directory build. Branding, card layouts and account requirements are agreed per project; ask Aurora about the appropriate offline or connected setup for your group. | [Details](https://aurorasoftwarelabs.pages.dev/products/aurora-identity-hub) |
 | **Aurora Crew Hub** | A personalised online community hub with profiles, a shared wall, events, polls, photos, games, trip planning, shared expenses and owner administration. Customer installations use a separate database and invitation-based membership. | [Details](https://aurorasoftwarelabs.pages.dev/products/aurora-crew-hub) |
 | **Aurora Parish Hub** | A parish-branded community and administration implementation with an owner-managed customer setup. Explore the browser-local demo; live membership, office workflows and notifications require the configured backend and applicable migrations. | [Details](https://aurorasoftwarelabs.pages.dev/products/aurora-parish-hub) · [Open](https://parish-hub-template.pages.dev/) |
-| **Aurora WhatsApp Support Bot** | A WhatsApp support automation codebase with product knowledge, reply routing and optional AI responses. Deployment and the messaging account must be configured by the operator. | [Details](https://aurorasoftwarelabs.pages.dev/products/aurora-whatsapp-support-bot) |
 
-## Prototypes and workshop projects
+## In development
 
 | Product | What it helps you do | Explore |
 | --- | --- | --- |
 | **Veya** | An early local communication prototype with conversations, announcement previews, a composer, profile settings and interface controls. It does not provide a production messaging service. | [Details](https://aurorasoftwarelabs.pages.dev/products/veya) |
-| **ShopLedger Legacy Workshop** | A legacy workshop repository covering products, customers, orders, invoices, stock and a customer ledger. It is development material for inspection and exercises. | [Details](https://aurorasoftwarelabs.pages.dev/products/shopledger-legacy-workshop) · [Source](https://github.com/aurorasoftware-labs/shopledger-legacy-workshop) |
 
 ## A clear scope for each product
 
-Veya is a local communication prototype, and ShopLedger is workshop source. Their catalog entries do not imply production availability. Tailored installations need their own configuration and agreed hosting, licensing and handover. Optional AI providers have their own access and usage requirements. Check the product details for storage, setup and limits.
+Veya is a local communication prototype. Tailored installations require their own configuration and agreed hosting, licensing and handover. Check each product page for setup, storage and practical limits.
+
 
 CropGuard installers are distributed through the [public downloads repository](https://github.com/aurorasoftware-labs/cropguard-downloads/releases). The [OMNIS repair-demo repository](https://github.com/aurorasoftware-labs/test) is intentionally faulty demonstration source, rather than a standalone product.
 
